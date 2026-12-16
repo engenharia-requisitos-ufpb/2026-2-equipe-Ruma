@@ -2,7 +2,14 @@
 
 | ID | Origem | Solicitação | Decisão e justificativa | Impacto nos artefatos | Responsável | Issue/PR | Estado |
 |---|---|---|---|---|---|---|---|
-| MUD-001 | VAL-001 | [pedido] | [aceitar/adiar/rejeitar + motivo] | RF-001, UC-001 | [nome] | [link] | Pendente |
+| MUD-001 | VAL-002 | Rever prioridade do lembrete (RF-009) | Aceita: Should para Could (menor média) | RF-009 | Hugo Ribeiro | [PENDENTE: link] | Em revisão |
+| MUD-002 | VAL-002 | Ver o ticket sem internet | Aceita: novo RNF-010 | RNF-010, UC-002, UC-003 | Lara Gomes | [PENDENTE: link] | Em revisão |
+| MUD-003 | Equipe | Evitar digitação da matrícula na catraca | Aceita: QR Code e código de 4 caracteres coexistem | RF-004, RF-005, UC-003 | João Bosco Duarte | [PR #1](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/1) | Em revisão |
+| MUD-004 | VAL-002 | Compra antecipada, semanal ou mensal | Atendida em parte pelo agendamento (regra institucional); encaminhada à PRAPE/SRU | RF-015, UC-004 | Hugo Ribeiro | [PENDENTE: link] | Atendida em parte; aguarda PRAPE/SRU |
+| MUD-005 | VAL-002 | Ver a fila em tempo real | Adiada: o RUMA não mede a fila externa | RF-011 | Hugo Ribeiro | [PENDENTE: link] | Adiada |
+| MUD-006 | Professora | Gerar relatórios de uso | Aceita: RF-011 de Won't para Should | RF-011, UC-009 | Hugo Ribeiro | [PENDENTE: link] | Em revisão |
 
 ## Mudanças não realizadas
-[Explicar motivos, riscos e efeitos sobre o escopo.]
+- **Compra antecipada:** a regra do RU só permite compra no dia (RN-001). Efeito: parte dos pedidos fica sem atendimento completo.
+- **Fila em tempo real:** não entra nesta versão. Efeito: o usuário não sabe o tamanho da fila antes de ir.
+- **Ampliação física do RU, número de caixas e catracas, fila da comida:** fora do alcance do software; a fila pode persistir por capacidade.
