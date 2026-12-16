@@ -3,8 +3,8 @@
 ## Plano
 | ID | Objetivo | Participantes/perfis | Tarefas ou questões | Critérios de sucesso | Responsáveis |
 |---|---|---|---|---|---|
-| VAL-001 | Inspecionar os requisitos (ambiguidade, completude, verificabilidade) | Equipe | Inspeção interna em duas rodadas | [PENDENTE: critério de saída da inspeção] | Toda a equipe |
-| VAL-002 | Confirmar o problema, a utilidade das funcionalidades e as restrições de uso | Usuários do RU (comunidade UFPB) | Questionário: uso do RU e tempo de fila; etapa em que mais se perde tempo; utilidade de cada funcionalidade (1 a 5) e função única; restrições de uso; pergunta aberta | [PENDENTE: critério definido antes da coleta] | Ana Carolina Camilo |
+| VAL-001 | Inspecionar os requisitos (ambiguidade, completude, verificabilidade) | Equipe | Inspeção interna em duas rodadas | Não foi registrado critério de saída antes da inspeção | Toda a equipe |
+| VAL-002 | Confirmar o problema, a utilidade das funcionalidades e as restrições de uso | Usuários do RU (comunidade UFPB) | Questionário: uso do RU e tempo de fila; etapa em que mais se perde tempo; utilidade de cada funcionalidade (1 a 5) e função única; restrições de uso; pergunta aberta | Não foi registrado critério de sucesso antes da coleta | Ana Carolina Camilo |
 
 ## Execução e resultados
 | ID | Data | Método executado | Evidência anonimizada | Resultado | Limitações | Decisão/issue |

@@ -11,7 +11,7 @@ Registrar decisões relevantes, inclusive as tomadas em reunião presencial. Rec
 - **Participantes e contribuições:** Toda a equipe (Ana Carolina Camilo, Hugo Ribeiro, João Bosco Duarte, Lara Gomes, Rebeca Belmont e Ruan Campelo). A equipe analisou em conjunto os resultados do questionário e viu que o lembrete era a função menos prioritária para os usuários.
 - **Divergências / pendências:** Nenhuma divergência registrada.
 - **Impacto:** RF-009, VAL-002
-- **Issue / PR:** [PENDENTE: link]
+- **Issue / PR:** [PR #2](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/2) (registro da decisão)
 
 ## DEC-002 — Ticket visível sem internet
 - **Data:** 11/12/2026
@@ -22,7 +22,7 @@ Registrar decisões relevantes, inclusive as tomadas em reunião presencial. Rec
 - **Participantes e contribuições:** Toda a equipe (Ana Carolina Camilo, Hugo Ribeiro, João Bosco Duarte, Lara Gomes, Rebeca Belmont e Ruan Campelo). A partir do questionário, a equipe concluiu que a falta de internet na fila é um problema real para os estudantes e que o ticket não poderia depender dela.
 - **Divergências / pendências:** Nenhuma divergência registrada. Pendência: estabilidade da internet do lado do fiscal (D5).
 - **Impacto:** RNF-010, RNF-003, RF-013, UC-002, UC-003
-- **Issue / PR:** [PENDENTE: link]
+- **Issue / PR:** [PR #2](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/2) (registro da decisão)
 
 ## DEC-003 — QR Code e código de validação coexistem
 - **Data:** 17/11/2026
@@ -33,7 +33,7 @@ Registrar decisões relevantes, inclusive as tomadas em reunião presencial. Rec
 - **Participantes e contribuições:** Toda a equipe (Ana Carolina Camilo, Hugo Ribeiro, João Bosco Duarte, Lara Gomes, Rebeca Belmont e Ruan Campelo). A equipe discutiu se seria possível depender só do QR Code e decidiu em conjunto oferecer também a entrada pelo código.
 - **Divergências / pendências:** O ponto discutido foi a falta de certeza sobre o equipamento dos fiscais. Pendência: confirmar com o RU e a SIGAA/TI como a validação será feita (D5).
 - **Impacto:** RF-004, RF-005, RNF-002, UC-003
-- **Issue / PR:** [PENDENTE: link]
+- **Issue / PR:** [PR #2](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/2) (registro da decisão), [PR #1](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/1) (RF-004 e RF-005)
 
 ## DEC-004 — Plataformas e meios de pagamento
 - **Data:** 15/11/2026
@@ -44,7 +44,7 @@ Registrar decisões relevantes, inclusive as tomadas em reunião presencial. Rec
 - **Participantes e contribuições:** Toda a equipe (Ana Carolina Camilo, Hugo Ribeiro, João Bosco Duarte, Lara Gomes, Rebeca Belmont e Ruan Campelo). A equipe tomou como base as formas de pagamento já aceitas pelo RU.
 - **Divergências / pendências:** Nenhuma divergência registrada. Pendência: confirmar se o pagamento pode ser iniciado pelo app (D4).
 - **Impacto:** RF-003, RNF-007
-- **Issue / PR:** [PENDENTE: link]
+- **Issue / PR:** [PR #2](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/2) (registro da decisão)
 
 ## DEC-005 — Compra somente no dia do consumo
 - **Data:** 16/10/2026
@@ -55,7 +55,7 @@ Registrar decisões relevantes, inclusive as tomadas em reunião presencial. Rec
 - **Participantes e contribuições:** Toda a equipe (Ana Carolina Camilo, Hugo Ribeiro, João Bosco Duarte, Lara Gomes, Rebeca Belmont e Ruan Campelo). Na análise documental, a equipe descobriu que a compra só no dia é uma regra do RU e concluiu que o app deveria respeitá-la.
 - **Divergências / pendências:** Nenhuma divergência registrada. Pendência: posição da PRAPE/SRU sobre a compra antecipada (D1).
 - **Impacto:** RN-001, RF-015, UC-004
-- **Issue / PR:** [PENDENTE: link]
+- **Issue / PR:** [PR #2](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/2) (registro da decisão)
 
 ## DEC-006 — Fila em tempo real fora desta versão
 - **Data:** 11/12/2026
@@ -66,7 +66,7 @@ Registrar decisões relevantes, inclusive as tomadas em reunião presencial. Rec
 - **Participantes e contribuições:** Toda a equipe (Ana Carolina Camilo, Hugo Ribeiro, João Bosco Duarte, Lara Gomes, Rebeca Belmont e Ruan Campelo). A partir do questionário, a equipe concluiu que a fila em tempo real era menos prioritária que a compra do ticket.
 - **Divergências / pendências:** Nenhuma divergência registrada. Pendência: reavaliar a função em uma versão futura.
 - **Impacto:** RF-011
-- **Issue / PR:** [PENDENTE: link]
+- **Issue / PR:** [PR #2](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/2) (registro da decisão)
 
 ## DEC-007 — Relatórios de uso
 - **Data:** 19/11/2026
@@ -77,4 +77,4 @@ Registrar decisões relevantes, inclusive as tomadas em reunião presencial. Rec
 - **Participantes e contribuições:** Toda a equipe (Ana Carolina Camilo, Hugo Ribeiro, João Bosco Duarte, Lara Gomes, Rebeca Belmont e Ruan Campelo). A partir da sugestão da professora, a equipe discutiu o tema e decidiu em conjunto incluir as telas.
 - **Divergências / pendências:** Nenhuma divergência registrada.
 - **Impacto:** RF-011, UC-009, UI-011
-- **Issue / PR:** [PENDENTE: link]
+- **Issue / PR:** [PR #2](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/2) (registro da decisão)
