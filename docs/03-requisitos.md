@@ -8,7 +8,7 @@ Preencher as fichas individuais em `docs/requisitos/` copiando `RF-MODELO.md` ou
 | ID | Nome | Prioridade | Status | Origem | Arquivo |
 |---|---|---|---|---|---|
 | RF-001 | Entrar no app com matrícula institucional | Must | Proposto | Usuário / Marco I, Portaria (ENT-002) | [RF-001.md](requisitos/RF-001.md) |
-| RF-002 | Identificar categoria de acesso e valor | Must | Proposto | Sistema / Portaria PRAPE nº 278/2025 (ENT-002) | [RF-002.md](requisitos/RF-002.md) |
+| RF-002 | Identificar categoria de acesso e valor | Must | Proposto | Sistema / Portaria UFPB nº 278/2025 (ENT-002) | [RF-002.md](requisitos/RF-002.md) |
 | RF-003 | Comprar e pagar o ticket | Must | Proposto | Usuário / Entrevistas (ENT-001) | [RF-003.md](requisitos/RF-003.md) |
 | RF-004 | Gerar QR Code e código de validação | Must | Proposto | Sistema / Marco I | [RF-004.md](requisitos/RF-004.md) |
 | RF-005 | Validar o ticket na entrada | Must | Proposto | Fiscal / Marco I | [RF-005.md](requisitos/RF-005.md) |

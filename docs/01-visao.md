@@ -60,7 +60,7 @@ Ruan tem 32 anos e é funcionário terceirizado na entrada do RU. Fica estressad
 ### Funcionário / administração do RU
 Perfil administrativo que atualiza o cardápio, acompanha as vendas e o movimento de entradas por relatórios de uso (RF-011) e, quando necessário, apoia o fiscal na validação pela matrícula digitada (RF-013).
 
-### Categorias de acesso (Portaria PRAPE nº 278/2025)
+### Categorias de acesso (Portaria UFPB nº 278/2025)
 | Categoria | Subsídio | Quem se enquadra |
 |---|---|---|
 | I | Total | Estudantes de nível Técnico, Graduação e Pós-Graduação Stricto Sensu com Auxílio RU; crianças com Auxílio RU Parentalidade |
