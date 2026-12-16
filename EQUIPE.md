@@ -1,18 +1,23 @@
 # Equipe e responsabilidade de trabalho
 
-**Projeto:** [nome]  
-**Turma / semestre:** [preencher]  
-**Repositório:** [URL]  (caso tenha um repositório extra com código, favor adicionar aqui também)
+**Projeto:** RUMA
+**Turma / semestre:** [PENDENTE: turma] / 26.2
+**Repositório:** https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma  (caso tenha um repositório extra com código, favor adicionar aqui também)
 
 | Integrante | Identificador GitHub | Responsabilidades iniciais | Outras contribuições |
 |---|---|---|---|
-| [Pessoa A] | @usuario | [artefato] | [elicitação/revisão/etc.] |
+| Ana Carolina Camilo | [PENDENTE: usuário] | [PENDENTE: artefato] | [PENDENTE: contribuições] |
+| Hugo Ribeiro | [PENDENTE: usuário] | [PENDENTE: artefato] | [PENDENTE: contribuições] |
+| João Bosco Duarte | @JoaoBoscoDuarte | [PENDENTE: artefato] | [PENDENTE: contribuições] |
+| Lara Gomes | [PENDENTE: usuário] | [PENDENTE: artefato] | [PENDENTE: contribuições] |
+| Rebeca Belmont | [PENDENTE: usuário] | [PENDENTE: artefato] | [PENDENTE: contribuições] |
+| Ruan Campelo | [PENDENTE: usuário] | [PENDENTE: artefato] | [PENDENTE: contribuições] |
 
 ## Acordos (caso faça sentido para o time, preencher também essas informações)
-- Canal principal de comunicação: [preencher]
-- Frequência de alinhamento: [preencher]
-- Prazo usual para responder a pedidos de revisão: [preencher]
-- Como comunicar impedimentos: [preencher]
-- Como resolver divergências: [preencher]
+- Canal principal de comunicação: [PENDENTE: preencher]
+- Frequência de alinhamento: [PENDENTE: preencher]
+- Prazo usual para responder a pedidos de revisão: [PENDENTE: preencher]
+- Como comunicar impedimentos: [PENDENTE: preencher]
+- Como resolver divergências: [PENDENTE: preencher]
 
 > Não registrem dados pessoais sensíveis neste arquivo.
