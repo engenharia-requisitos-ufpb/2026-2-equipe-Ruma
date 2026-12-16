@@ -1,4 +1,10 @@
-# srs-template
+# RUMA — Especificação de Requisitos de Software
+
+Aplicativo para reduzir a fila do Restaurante Universitário (RU) da UFPB: o usuário compra o ticket pelo celular e entra com QR Code ou código de validação. Projeto da disciplina de Requisitos, Centro de Informática/UFPB, semestre 26.2.
+
+Documentos: [visão](docs/01-visao.md) · [elicitação](docs/02-elicitacao.md) · [requisitos](docs/03-requisitos.md) · [regras de negócio](docs/04-regras-negocio.md) · [casos de uso](docs/05-casos-de-uso.md) · [interfaces](docs/06-interfaces.md) · [validação](docs/07-validacao.md) · [rastreabilidade](docs/08-rastreabilidade.md) · [equipe](EQUIPE.md)
+
+## Sobre o repositório
 Este repositório constitui o ambiente oficial de desenvolvimento e acompanhamento da Especificação de Requisitos de Software (SRS) da equipe.
 
 **Regras de acesso e organização**
