@@ -2,7 +2,11 @@
 
 | ID | Data | Artefato | Autor da proposta | Revisor | Problema e evidência | Ação/justificativa | PR |
 |---|---|---|---|---|---|---|---|
-| REV-001 | [data] | RF-001 | [nome] | [nome diferente] | [descrição] | [corrigido/aceito com justificativa] | [link] |
+| REV-001 | 30/11/2026 | RF-003, RN-003 | Equipe (texto do Marco I) | Equipe (inspeção interna, 1ª rodada, VAL-001) | "Compra via Pix ou cartão" — ambiguidade: não diz quem processa o pagamento (severidade alta) | Corrigido: canal institucional | [PENDENTE: link, PRs do João e da Ana] |
+| REV-002 | 30/11/2026 | RNF-001 | Equipe (texto do Marco I) | Equipe (inspeção interna, 1ª rodada, VAL-001) | "Reduz o tempo de validação" — não verificável (média) | Corrigido: até 4 s em 90% das tentativas | [PENDENTE: link, PR da Lara] |
+| REV-003 | 30/11/2026 | RF-001 | Equipe (texto do Marco I) | Equipe (inspeção interna, 1ª rodada, VAL-001) | "Login com matrícula institucional" — incompletude: não cobre Categoria III nem crianças (média) | Formalizado como dúvida D2 | [PENDENTE: link, PRs do João e da Ana] |
+| REV-004 | 30/11/2026 | RNF-003, RF-013 | Equipe (texto do Marco I) | Equipe (inspeção interna, 1ª rodada, VAL-001) | Matrícula digitada como alternativa — incompletude: não diz quando vale (média) | Corrigido em RNF-003 | [PENDENTE: link, PR da Lara] |
+| REV-005 | 11/12/2026 | RF-011 | Equipe (texto do Marco I) | Equipe (inspeção interna, 2ª rodada, VAL-001) | "Gerar relatórios de uso" — não verificável: não diz quais dados nem período (média) | Corrigido: indicadores, período e formato definidos | [PENDENTE: link, PR do Hugo] |
 
 ## Checklist do revisor
 - [ ] Clareza e ausência de ambiguidades
