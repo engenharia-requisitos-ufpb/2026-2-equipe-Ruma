@@ -9,7 +9,7 @@
 | Ana Carolina Camilo | [PENDENTE: usuário] | [PENDENTE: artefato] | [PENDENTE: contribuições] |
 | Hugo Ribeiro | [PENDENTE: usuário] | [PENDENTE: artefato] | [PENDENTE: contribuições] |
 | João Bosco Duarte | @JoaoBoscoDuarte | [PENDENTE: artefato] | [PENDENTE: contribuições] |
-| Lara Gomes | [PENDENTE: usuário] | [PENDENTE: artefato] | [PENDENTE: contribuições] |
+| Lara Gomes | @LaraGGomes | Requisitos não funcionais | Colaboração em todos os requisitos; revisão de RF-006 a RF-015; análise documental (ENT-002); brainstorming (ENT-003) |
 | Rebeca Belmont | [PENDENTE: usuário] | [PENDENTE: artefato] | [PENDENTE: contribuições] |
 | Ruan Campelo | [PENDENTE: usuário] | [PENDENTE: artefato] | [PENDENTE: contribuições] |
 
