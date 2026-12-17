@@ -7,7 +7,7 @@
 | Integrante | Identificador GitHub | Responsabilidades iniciais | Outras contribuições |
 |---|---|---|---|
 | Ana Carolina Camilo | [PENDENTE: usuário] | [PENDENTE: artefato] | [PENDENTE: contribuições] |
-| Hugo Ribeiro | [PENDENTE: usuário] | [PENDENTE: artefato] | [PENDENTE: contribuições] |
+| Hugo Ribeiro | @HugoVascRib | Requisitos funcionais (RF-006 a RF-015) | Análise documental (ENT-002), brainstorming (ENT-003), inspeção interna (VAL-001) e revisão (elicitação, validação, RF-016 e RF-017) |
 | João Bosco Duarte | @JoaoBoscoDuarte | [PENDENTE: artefato] | [PENDENTE: contribuições] |
 | Lara Gomes | @LaraGGomes | Requisitos não funcionais | Colaboração em todos os requisitos; revisão de RF-006 a RF-015; análise documental (ENT-002); brainstorming (ENT-003) |
 | Rebeca Belmont | [PENDENTE: usuário] | [PENDENTE: artefato] | [PENDENTE: contribuições] |
