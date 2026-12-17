@@ -4,7 +4,7 @@
 |---|---|---|---|---|
 | Visão | João Bosco Duarte | Toda a equipe | Ana Carolina Camilo | [PR #1](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/1) |
 | Elicitação | Ana Carolina Camilo | Toda a equipe | Hugo Ribeiro | [PR #2](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/2) |
-| Requisitos | João Bosco Duarte (RF-001 a 005), Hugo Ribeiro (RF-006 a 015), Ana Carolina Camilo (RF-016 e 017), Lara Gomes (RNF) | Toda a equipe | Ana Carolina Camilo (RF-001 a 005), Lara Gomes (RF-006 a 015), Hugo Ribeiro (RF-016 e 017), Rebeca Belmont (RNF) | [PR #1](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/1), [PR #2](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/2), [PENDENTE: links dos PRs do Hugo e da Lara] |
+| Requisitos | João Bosco Duarte (RF-001 a 005), Hugo Ribeiro (RF-006 a 015), Ana Carolina Camilo (RF-016 e 017), Lara Gomes (RNF) | Toda a equipe | Ana Carolina Camilo (RF-001 a 005), Lara Gomes (RF-006 a 015), Hugo Ribeiro (RF-016 e 017), Rebeca Belmont (RNF) | [PR #1](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/1), [PR #2](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/2), [PR #4](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/4), [PENDENTE: link do PR da Lara] |
 | Casos de uso | Rebeca Belmont (UC-001 a 008), Ruan Campelo (UC-009) | Toda a equipe | Ruan Campelo (UC-001 a 008), João Bosco Duarte (UC-009) | [PENDENTE: links dos PRs da Rebeca e do Ruan] |
 | Validação | Ana Carolina Camilo | Toda a equipe | Hugo Ribeiro | [PR #2](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/2) |
 
