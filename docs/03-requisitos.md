@@ -51,7 +51,7 @@ Ajustes após a validação (VAL-002): a compra do ticket (RF-003) foi confirmad
 ## Checklist de qualidade
 - [x] Cada requisito possui ID único, origem, prioridade e status
 - [x] Cada RF descreve comportamento observável do sistema
-- [ ] Cada RNF apresenta condição e medida de verificação
+- [x] Cada RNF apresenta condição e medida de verificação
 - [x] Regras de negócio não estão confundidas com RF/RNF
 - [ ] Conflitos, dependências e exceções estão explícitos
 - [ ] Requisitos críticos possuem justificativa de prioridade
