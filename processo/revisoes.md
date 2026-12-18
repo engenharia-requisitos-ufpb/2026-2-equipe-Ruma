@@ -9,7 +9,7 @@
 | REV-005 | 11/12/2026 | RF-011 | Equipe (texto do Marco I) | Equipe (inspeção interna, 2ª rodada, VAL-001) | "Gerar relatórios de uso" — não verificável: não diz quais dados nem período (média) | Corrigido: indicadores, período e formato definidos | [PR #4](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/4) |
 
 ## Nota sobre revisões de PRs
-Os registros `REV-001` a `REV-005` documentam os defeitos encontrados nas duas rodadas de inspeção interna (`VAL-001`). As revisões cruzadas individuais dos PRs #1 a #7 (atribuídas em [responsabilidades.md](responsabilidades.md)) foram conduzidas diretamente nos Pull Requests do GitHub e não tiveram verificações individuais transcritas nesta tabela.
+Os registros `REV-001` a `REV-005` documentam os defeitos encontrados nas duas rodadas de inspeção interna (`VAL-001`). Nas revisões cruzadas feitas nos Pull Requests do GitHub, os PRs #4, #5 e #6 foram aprovados por outro integrante; os PRs #1, #2, #3 e #7 foram integrados sem revisão registrada e aguardam revisão posterior nos próprios PRs. Essas revisões individuais não foram transcritas nesta tabela.
 
 ## Checklist do revisor (aplicado na inspeção VAL-001)
 - [x] Clareza e ausência de ambiguidades (REV-001)
