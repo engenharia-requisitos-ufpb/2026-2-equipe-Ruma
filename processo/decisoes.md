@@ -78,3 +78,36 @@ Registrar decisões relevantes, inclusive as tomadas em reunião presencial. Rec
 - **Divergências / pendências:** Nenhuma divergência registrada.
 - **Impacto:** RF-011, UC-009, UI-011
 - **Issue / PR:** [PR #2](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/2) (registro da decisão)
+
+## DEC-008 — Formato do código de validação
+- **Data:** 18/12/2026
+- **Problema / necessidade:** O protótipo mostra identificadores como RU-0511-0482, mas o código de validação tem 4 caracteres (INC-004).
+- **Alternativas consideradas:** Manter o código de 4 caracteres ou adotar o formato RU-0000-0000 como código de validação
+- **Critérios e argumentos:** O código de 4 caracteres foi avaliado no questionário (média 4,23; 78% com nota 4 ou 5) e é mais rápido de digitar na entrada. No protótipo, o RU-0000-0000 aparece na cobrança.
+- **Decisão e justificativa:** Manter o código de validação com 4 caracteres alfanuméricos. RU-0000-0000 passa a ser o identificador da cobrança.
+- **Participantes e contribuições:** Ana Carolina Camilo propôs a decisão para resolver a inconsistência apontada na rastreabilidade; a equipe a aprova na revisão do PR.
+- **Divergências / pendências:** Nenhuma divergência registrada até a revisão do PR.
+- **Impacto:** RF-004, glossário (01-visao.md), UI-004, UI-011
+- **Issue / PR:** [PR #7](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/7)
+
+## DEC-009 — Autenticação do fiscal e do funcionário do RU
+- **Data:** 18/12/2026
+- **Problema / necessidade:** O login descrito usa matrícula do SIGAA, mas o fiscal é terceirizado e não há requisito para a autenticação dos perfis de fiscal e funcionário (INC-008).
+- **Alternativas consideradas:** Credencial individual com perfil atribuído pelo RU, dispositivo do posto já autenticado sem login individual, ou encaminhar a dúvida ao RU e à SIGAA/TI
+- **Critérios e argumentos:** O registro de cada entrada precisa identificar o fiscal (RNF-009), o que o login por dispositivo não permite.
+- **Decisão e justificativa:** Fiscais e funcionários do RU entram com credencial individual criada pela administração do RU/SRU, com perfil de fiscal ou administrativo.
+- **Participantes e contribuições:** Ana Carolina Camilo propôs a decisão para resolver a inconsistência apontada na rastreabilidade; a equipe a aprova na revisão do PR.
+- **Divergências / pendências:** Nenhuma divergência registrada até a revisão do PR.
+- **Impacto:** RF-001, RF-005, RNF-009, UC-003, UC-006, UC-009
+- **Issue / PR:** [PR #7](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/7)
+
+## DEC-010 — Caso de uso para todos os problemas reportados
+- **Data:** 18/12/2026
+- **Problema / necessidade:** O RF-016 cobre quatro categorias de problema, mas o UC-008 só cobria o reembolso (INC-002).
+- **Alternativas consideradas:** Criar um novo caso de uso, ampliar o UC-008 ou reduzir o RF-016 ao reembolso
+- **Critérios e argumentos:** As quatro categorias seguem o mesmo fluxo (escolher categoria e ticket, descrever, receber protocolo); só o reembolso muda de destino (PRAPE/SRU).
+- **Decisão e justificativa:** O UC-008 passa a se chamar "Reportar problema", com o reembolso como fluxo alternativo A1.
+- **Participantes e contribuições:** Ana Carolina Camilo propôs a decisão para resolver a inconsistência apontada na rastreabilidade; a equipe a aprova na revisão do PR.
+- **Divergências / pendências:** Nenhuma divergência registrada até a revisão do PR.
+- **Impacto:** UC-008, RF-016, 05-casos-de-uso.md
+- **Issue / PR:** [PR #7](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/7)

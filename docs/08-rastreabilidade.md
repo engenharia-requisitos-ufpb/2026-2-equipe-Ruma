@@ -44,12 +44,12 @@ A gravidade é uma estimativa a confirmar pela equipe.
 | ID | Artefatos em conflito | Problema | Gravidade | Issue | Situação |
 |---|---|---|---|---|---|
 | INC-001 | RF-017, UC | RF-017 não tem caso de uso nem aparece na matriz casos de uso x requisitos. | G2 | — | Justificado em RF-017: consulta simples, coberta pelo CA-01 |
-| INC-002 | RF-016, UC-008 | RF-016 cobre quatro categorias de problema, UC-008 só cobre reembolso. | G2 | — | Aberto |
+| INC-002 | RF-016, UC-008 | RF-016 cobre quatro categorias de problema, UC-008 só cobre reembolso. | G2 | — | Resolvido (DEC-010): UC-008 ampliado para "Reportar problema" |
 | INC-003 | RNF-002, UC-002, UI-004 | O protótipo vende ticket por refeição (café, almoço, jantar), RNF-002 e UC-002 tratam um ticket por dia. | G3 | — | Aberto |
-| INC-004 | RF-004, UI-004, UI-011 | O protótipo mostra identificadores como RU-0511-0482 (cobrança) e RU-0711-2290 (coluna "código" do relatório), o código de validação tem 4 caracteres. | G2 | — | Aberto |
+| INC-004 | RF-004, UI-004, UI-011 | O protótipo mostra identificadores como RU-0511-0482 (cobrança) e RU-0711-2290 (coluna "código" do relatório), o código de validação tem 4 caracteres. | G2 | — | Resolvido (DEC-008): RU-0000-0000 identifica a cobrança; a coluna "código" da UI-011 ainda precisa ser renomeada no protótipo |
 | INC-005 | UI-003, 006, 007, 008, 010 | Compra imediata, cardápio, edição, dependentes e reembolso não têm tela no protótipo. | G2 | — | Aberto |
 | INC-006 | UI-011 | Tela de exportação mostra 186 códigos recusados, o relatório mostra 135. | G1 | — | Aberto |
 | INC-007 | RN-005, UC-001 | Visitantes (Categoria III) não têm requisito nem fluxo de acesso (D2). | G3 | — | Aberto |
-| INC-008 | RF-001, UC-003, UC-006, UC-009 | Não há requisito para autenticação e perfis de fiscal e funcionário, o login descrito usa matrícula. | G3 | — | Aberto |
+| INC-008 | RF-001, UC-003, UC-006, UC-009 | Não há requisito para autenticação e perfis de fiscal e funcionário, o login descrito usa matrícula. | G3 | — | Resolvido (DEC-009): credencial individual com perfil atribuído pela administração do RU/SRU |
 | INC-009 | RNF-008 | Área de toque é critério de nível AAA no WCAG 2.1, mas o requisito cita nível AA. | G1 | — | Registrado em RNF-008, aguarda o RU definir o critério de área de toque |
 | INC-010 | RNF-009, RF-011 | O registro de entradas é Could, mas o relatório (Should) e a validação dependem dele. | G2 | — | Aberto |
