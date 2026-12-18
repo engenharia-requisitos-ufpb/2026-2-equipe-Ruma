@@ -2,7 +2,7 @@
 
 | ID | Regra | Origem | Requisitos afetados | Exceções |
 |---|---|---|---|---|
-| RN-001 | Cada ticket é emitido somente no dia do consumo e vale para uma refeição específica (café da manhã, almoço ou jantar); não há compra antecipada, e consumir outra refeição exige um novo ticket (DEC-011). O usuário pode agendar a autorização do pagamento no banco (RF-015). | Regra do RU (ENT-002) e DEC-011 | RF-003, RF-004, RF-006, RF-015, RNF-002 | — |
+| RN-001 | Cada ticket é emitido somente no dia do consumo e vale para uma refeição específica (café da manhã, almoço ou jantar); não há compra antecipada, e consumir outra refeição exige um novo ticket (DEC-011). O usuário pode agendar a autorização do pagamento no banco (RF-015). | Regra do RU (ENT-002); a limitação a uma refeição específica é decisão da equipe (DEC-011), a confirmar com o RU (D9) | RF-003, RF-004, RF-006, RF-015, RNF-002 | — |
 | RN-002 | Categorias e valores: I (subsídio total), II (60% de subsídio), III (sem subsídio). | Portaria UFPB nº 278/2025 (ENT-002) | RF-002, RF-012 | — |
 | RN-003 | O pagamento é processado pelo canal e pela conta única da instituição (PRAPE/SRU); o RUMA integra o app, mas não retém, não armazena dados de pagamento nem decide valores. | Marco I (a portaria não trata da conta) | RF-003, RF-015, RNF-004 | — |
 | RN-004 | Casos não previstos (cônjuges, dependentes) são tratados pela SRU com a PRAPE; o RUMA não cria critérios de acesso. | Portaria UFPB nº 278/2025 | RF-014 | — |
