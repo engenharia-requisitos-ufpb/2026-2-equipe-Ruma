@@ -121,7 +121,7 @@ Registrar decisões relevantes, inclusive as tomadas em reunião presencial. Rec
 - **Participantes e contribuições:** Hugo Ribeiro registrou a definição da equipe para resolver a inconsistência `INC-003`; a equipe revisa na aprovação do PR.
 - **Divergências / pendências:** Nenhuma divergência registrada até a revisão do PR.
 - **Impacto:** 01-visao.md (glossário), RN-001, RF-003, RF-004, RF-006, RF-012, RF-015, RNF-002, UC-002, UC-003, UC-004, 08-rastreabilidade.md
-- **Issue / PR:** A vincular ao PR de fechamento
+- **Issue / PR:** [PR #8](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/8)
 
 ## DEC-012 — Prioridade do registro de auditoria das entradas (RNF-009)
 - **Data:** 18/12/2026
@@ -132,7 +132,7 @@ Registrar decisões relevantes, inclusive as tomadas em reunião presencial. Rec
 - **Participantes e contribuições:** Hugo Ribeiro registrou a definição da equipe para resolver a inconsistência `INC-010`; a equipe revisa na aprovação do PR.
 - **Divergências / pendências:** O prazo de retenção segue dependente da instituição (D7).
 - **Impacto:** 03-requisitos.md, RNF-009, 08-rastreabilidade.md
-- **Issue / PR:** A vincular ao PR de fechamento
+- **Issue / PR:** [PR #8](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/8)
 
 ## DEC-013 — Delimitação de visitantes e terceirizados sem SIGAA fora desta versão
 - **Data:** 18/12/2026
@@ -143,7 +143,7 @@ Registrar decisões relevantes, inclusive as tomadas em reunião presencial. Rec
 - **Participantes e contribuições:** Hugo Ribeiro registrou a delimitação de escopo para resolver a inconsistência `INC-007`; a equipe revisa na aprovação do PR.
 - **Divergências / pendências:** Eventual atendimento a visitantes/terceirizados sem SIGAA em versões futuras depende de definição institucional (`D2`).
 - **Impacto:** 01-visao.md, 02-elicitacao.md (D2), RN-005, RF-001, RF-003, 08-rastreabilidade.md
-- **Issue / PR:** A vincular ao PR de fechamento
+- **Issue / PR:** [PR #8](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/8)
 
 ## DEC-014 — Inclusão dos dados de suporte (RF-016) na política de privacidade (RNF-004)
 - **Data:** 18/12/2026
@@ -154,4 +154,4 @@ Registrar decisões relevantes, inclusive as tomadas em reunião presencial. Rec
 - **Participantes e contribuições:** Hugo Ribeiro registrou o ajuste de consistência; a equipe revisa na aprovação do PR.
 - **Divergências / pendências:** O prazo exato de retenção dos relatos e anexos depende de validação institucional (`VAL-004`).
 - **Impacto:** 03-requisitos.md, RNF-004, RF-016, UC-008, 08-rastreabilidade.md
-- **Issue / PR:** A vincular ao PR de fechamento
+- **Issue / PR:** [PR #8](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/8)
