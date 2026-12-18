@@ -23,12 +23,12 @@ Evidências (questionário com 145 respostas, das quais 141 de usuários do RU; 
 | Interessado | Necessidade | Participação na elicitação/validação |
 |---|---|---|
 | Estudantes | Comprar o ticket e entrar no RU sem perder o intervalo; saber o cardápio | ENT-001, ENT-004 / VAL-002 |
-| Fiscais de entrada do RU | Validar rápido e sem erros, com menos reclamações na fila | [PENDENTE: fiscal participou de entrevista ou validação?] |
+| Fiscais de entrada do RU | Validar rápido e sem erros, com menos reclamações na fila | Nenhum fiscal participou; na ENT-001 foi entrevistada apenas uma funcionária do caixa do RU. O perfil aparece só como proto-persona (ENT-003) |
 | Funcionários / administração do RU | Atualizar o cardápio e acompanhar vendas e entradas | ENT-001 (uma funcionária do RU) |
 | Rede acadêmica (docentes, servidores, terceirizados, visitantes) | Acessar o RU como Categoria III | VAL-002 (1 docente) |
-| PRAPE / Superintendência dos RUs (SRU) | Regras de acesso, subsídio, dependentes e reembolso | [PENDENTE: ainda não consultada] |
-| Setor financeiro (conta única) | Recebimento dos pagamentos pelo canal institucional | [PENDENTE: ainda não consultado] |
-| SIGAA/TI | Integração de autenticação e dados | [PENDENTE: ainda não consultado] |
+| PRAPE / Superintendência dos RUs (SRU) | Regras de acesso, subsídio, dependentes e reembolso | Não consultada; decide as dúvidas D1 a D4, D7 e D8 ([02-elicitacao.md](02-elicitacao.md)) |
+| Setor financeiro (conta única) | Recebimento dos pagamentos pelo canal institucional | Não consultado; decide as dúvidas D4 e D6 ([02-elicitacao.md](02-elicitacao.md)) |
+| SIGAA/TI | Integração de autenticação e dados | Não consultado; decide as dúvidas D2, D5 e D6 ([02-elicitacao.md](02-elicitacao.md)) |
 | Equipe de desenvolvimento | Requisitos claros e verificáveis | ENT-003, ENT-005 / VAL-001 |
 
 ## 1.4 Perspectiva do produto
@@ -75,7 +75,7 @@ Perfil administrativo que atualiza o cardápio, acompanha as vendas e o moviment
 | Código | Identificador de uso único do ticket, apresentado como QR Code ou como código de validação |
 | Código de validação | Código de 4 caracteres alfanuméricos digitado pelo usuário na entrada |
 | Categoria de acesso | Classificação I, II ou III que define o subsídio |
-| PRAPE | [PENDENTE: nome por extenso]; órgão responsável pelas regras de acesso e pelo canal de pagamento, junto com a SRU |
+| PRAPE | Pró-Reitoria de Assistência e Promoção ao Estudante; órgão responsável pelas regras de acesso e pelo canal de pagamento, junto com a SRU |
 | SRU | Superintendência dos Restaurantes Universitários |
 | SIGAA | Sistema acadêmico da UFPB que autentica o usuário e fornece matrícula, categoria e foto |
 | Canal de pagamento institucional | Canal da PRAPE/SRU que processa o pagamento na conta única |
