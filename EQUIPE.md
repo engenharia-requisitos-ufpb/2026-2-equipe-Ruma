@@ -6,11 +6,11 @@
 
 | Integrante | Identificador GitHub | Responsabilidades iniciais | Outras contribuições |
 |---|---|---|---|
-| Ana Carolina Camilo | [PENDENTE: usuário] | [PENDENTE: artefato] | [PENDENTE: contribuições] |
+| Ana Carolina Camilo | @AnaCarolinaCamilo | Elicitação, validação, regras de negócio, RF-016 e RF-017 | Entrevistas (ENT-001), questionário (ENT-004/VAL-002), prototipação (ENT-005), revisão da Visão e de RF-001 a RF-005, registro de decisões, mudanças, revisões e responsabilidades |
 | Hugo Ribeiro | @HugoVascRib | Requisitos funcionais (RF-006 a RF-015) | Análise documental (ENT-002), brainstorming (ENT-003), inspeção interna (VAL-001) e revisão (elicitação, validação, RF-016 e RF-017) |
-| João Bosco Duarte | @JoaoBoscoDuarte | [PENDENTE: artefato] | [PENDENTE: contribuições] |
+| João Bosco Duarte | @JoaoBoscoDuarte | Visão e requisitos funcionais (RF-001 a RF-005) | Análise documental (ENT-002), brainstorming (ENT-003), ajustes em UC-001 a UC-008, revisão do UC-009, lições aprendidas e critérios de validação |
 | Lara Gomes | @LaraGGomes | Requisitos não funcionais | Colaboração em todos os requisitos; revisão de RF-006 a RF-015; análise documental (ENT-002); brainstorming (ENT-003) |
-| Rebeca Belmont | [PENDENTE: usuário] | [PENDENTE: artefato] | [PENDENTE: contribuições] |
+| Rebeca Belmont | @rebecabelmont | Casos de uso (UC-001 a UC-008) | Entrevistas (ENT-001), facilitação do brainstorming (ENT-003) e revisão dos requisitos não funcionais |
 | Ruan Campelo | @RuanCampello | Interfaces e protótipos, rastreabilidade e UC-009 | Prototipação (ENT-005) e revisão de UC-001 a UC-008 |
 
 ## Acordos (caso faça sentido para o time, preencher também essas informações)
