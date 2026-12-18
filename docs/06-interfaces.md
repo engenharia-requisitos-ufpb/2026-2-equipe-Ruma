@@ -42,9 +42,9 @@ RF-011.
 
 ![14 — Relatório de uso](evidencias/prototipo-14-relatorio.png)
 
-![15 — Exportar relatório](evidencias/prototipo-15-exportar.png)
+![15 — Exportar relatório](evidencias/prototipo-15-exportar-relatorio.png)
 
-![16 — Confirmação da exportação](evidencias/prototipo-16-confirmacao.png)
+![16 — Confirmação da exportação](evidencias/prototipo-16-confirmacao-exportacao.png)
 
 ## Diretrizes
 - Até 7 toques do login à compra (RNF-006).
