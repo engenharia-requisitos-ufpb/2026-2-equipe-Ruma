@@ -29,14 +29,14 @@ Preencher as fichas individuais em `docs/requisitos/` copiando `RF-MODELO.md` ou
 | ID | Atributo de qualidade | Critério verificável | Prioridade | Arquivo |
 |---|---|---|---|---|
 | RNF-001 | Desempenho | A validação de um código na entrada deve levar no máximo 4 segundos em 90% das tentativas, com 4G ou Wi-Fi do RU. | Must | [RNF-001.md](requisitos/RNF-001.md) |
-| RNF-002 | Segurança | Cada ticket deve ser de uso único, vinculado a um usuário e à data de sua emissão (dia do consumo, conforme RN-001), expirando às 23h59 dessa mesma data. O QR Code e o código de validação do mesmo ticket contam como um único uso, e o código de validação deve ser único entre os tickets válidos do dia. | Must | [RNF-002.md](requisitos/RNF-002.md) |
+| RNF-002 | Segurança | Cada ticket deve ser de uso único, vinculado a um usuário, à data de sua emissão (dia do consumo, conforme RN-001) e a uma refeição específica (café da manhã, almoço ou jantar — DEC-011), expirando às 23h59 dessa mesma data. Consumir outra refeição exige um novo ticket. O QR Code e o código de validação do mesmo ticket contam como um único uso, e o código de validação deve ser único entre os tickets válidos do dia. | Must | [RNF-002.md](requisitos/RNF-002.md) |
 | RNF-003 | Contingência | Quando o usuário estiver sem internet na entrada, a validação ocorre normalmente a partir do ticket exibido offline no app (RNF-010). Quando a internet ou o serviço do RU falharem, o modo de contingência por matrícula digitada (RF-013) deve ficar disponível ao fiscal em até 1 minuto, sem reiniciar o sistema, utilizando cache local criptografado (com os tickets válidos do dia e miniaturas comprimidas das fotos de perfil) e sincronizando os registros quando a conexão retornar. | Must | [RNF-003.md](requisitos/RNF-003.md) |
-| RNF-004 | Privacidade | O app não deve armazenar dados de cartão, conta bancária ou pagador de Pix; guarda apenas matrícula, categoria, identificador da transação de cobrança, estado dos tickets, a miniatura da foto do perfil obtida do cadastro institucional, os registros de validação e, para dependentes, os dados cadastrados com consentimento do responsável (LGPD). | Must | [RNF-004.md](requisitos/RNF-004.md) |
+| RNF-004 | Privacidade | O app não deve armazenar dados de cartão, conta bancária ou pagador de Pix; guarda apenas matrícula, categoria, identificador da transação de cobrança, estado dos tickets, a miniatura da foto do perfil obtida do cadastro institucional, os registros de validação, os dados de dependentes cadastrados com consentimento do responsável e os relatos de problema, protocolos e anexos fotográficos enviados voluntariamente no suporte (RF-016), mantidos pelo prazo necessário ao atendimento (LGPD, DEC-014). | Must | [RNF-004.md](requisitos/RNF-004.md) |
 | RNF-005 | Disponibilidade | O app deve ter disponibilidade de pelo menos 99% durante o funcionamento do RU, incluindo o pico. | Must | [RNF-005.md](requisitos/RNF-005.md) |
 | RNF-006 | Usabilidade | Um usuário novo deve conseguir comprar o ticket em até 7 toques depois do login, sem treinamento. | Should | [RNF-006.md](requisitos/RNF-006.md) |
 | RNF-007 | Compatibilidade | O app deve funcionar em Android 10 ou superior e iOS 15 ou superior. | Should | [RNF-007.md](requisitos/RNF-007.md) |
 | RNF-008 | Acessibilidade | O app deve seguir os critérios de contraste e de área de toque do WCAG 2.1, nível AA. | Should | [RNF-008.md](requisitos/RNF-008.md) |
-| RNF-009 | Auditoria | O sistema deve registrar data, hora, fiscal e forma de validação de cada entrada, pelo prazo que a instituição definir. | Could | [RNF-009.md](requisitos/RNF-009.md) |
+| RNF-009 | Auditoria | O sistema deve registrar data, hora, fiscal e forma de validação de cada entrada, pelo prazo que a instituição definir. | Should | [RNF-009.md](requisitos/RNF-009.md) |
 | RNF-010 | Disponibilidade | Depois de emitidos, o QR Code e o código de validação do dia devem continuar visíveis no app sem conexão com a internet. | Must | [RNF-010.md](requisitos/RNF-010.md) |
 
 Os valores numéricos dos RNF são propostas da equipe e ainda precisam ser confirmados com o RU.
@@ -44,7 +44,7 @@ Os valores numéricos dos RNF são propostas da equipe e ainda precisam ser conf
 ## Critério de priorização
 Escala MoSCoW (Must, Should, Could, Won't). A prioridade foi definida pela equipe a partir das causas das filas e ainda precisa ser confirmada com o RU. Um requisito é aceito somente se for específico, mensurável e verificável.
 
-Ajustes após a validação (VAL-002): a compra do ticket (RF-003) foi confirmada como principal e continua Must; RF-009 passou de Should para Could (menor média, 4,21; 1% o escolheria como função única); RF-011 passou de Won't para Should por decisão da equipe.
+Ajustes após a validação (VAL-002) e revisão de consistência: a compra do ticket (RF-003) foi confirmada como principal e continua Must; RF-009 passou de Should para Could (menor média, 4,21; 1% o escolheria como função única); RF-011 passou de Won't para Should por decisão da equipe (DEC-007); RNF-009 passou de Could para Should porque o relatório de uso (RF-011, Should) e a validação dependem dos registros de entrada (INC-010, DEC-012).
 
 Justificativa dos demais requisitos Must:
 
@@ -67,5 +67,5 @@ Justificativa dos demais requisitos Must:
 - [x] Cada RF descreve comportamento observável do sistema
 - [x] Cada RNF apresenta condição e medida de verificação
 - [x] Regras de negócio não estão confundidas com RF/RNF
-- [ ] Conflitos, dependências e exceções estão explícitos
+- [x] Conflitos, dependências e exceções estão explícitos
 - [x] Requisitos críticos possuem justificativa de prioridade

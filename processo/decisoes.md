@@ -111,3 +111,47 @@ Registrar decisões relevantes, inclusive as tomadas em reunião presencial. Rec
 - **Divergências / pendências:** Nenhuma divergência registrada até a revisão do PR.
 - **Impacto:** UC-008, RF-016, 05-casos-de-uso.md
 - **Issue / PR:** [PR #7](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/7)
+
+## DEC-011 — Ticket válido para um dia e uma refeição específica
+- **Data:** 18/12/2026
+- **Problema / necessidade:** O protótipo (`UI-004`) vende ticket por refeição (café da manhã, almoço ou jantar), enquanto `RNF-002` e `UC-002` tratavam um ticket genérico por dia (INC-003).
+- **Alternativas consideradas:** Manter um ticket único por dia ou vincular cada ticket a uma data e a uma refeição específica
+- **Critérios e argumentos:** O consumo no RU ocorre por turno de refeição; cada ticket corresponde a uma refeição específica do dia, e quem desejar fazer outra refeição (no mesmo dia ou em outro) deve adquirir um novo ticket. Isso alinha o SRS ao protótipo (`UI-004`, `UI-005`, `UI-011`) e aos relatórios por refeição (`RF-011`).
+- **Decisão e justificativa:** Cada ticket vale para um dia e uma refeição específica (café da manhã, almoço ou jantar). Consumir outra refeição exige um novo ticket.
+- **Participantes e contribuições:** Hugo Ribeiro registrou a definição da equipe para resolver a inconsistência `INC-003`; a equipe revisa na aprovação do PR.
+- **Divergências / pendências:** Horários por refeição, expiração e ticket da Categoria I seguem em aberto com o RU e a PRAPE/SRU (D9).
+- **Impacto:** 01-visao.md (glossário), RN-001, RF-003, RF-004, RF-006, RF-012, RF-015, RNF-002, UC-002, UC-003, UC-004, 08-rastreabilidade.md
+- **Issue / PR:** [PR #8](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/8)
+
+## DEC-012 — Prioridade do registro de auditoria das entradas (RNF-009)
+- **Data:** 18/12/2026
+- **Problema / necessidade:** `RNF-009` estava classificado como `Could`, mas o relatório de uso (`RF-011`, `Should`) e a validação na entrada (`RF-005`, `Must`) dependem dos registros de entrada (INC-010).
+- **Alternativas consideradas:** Manter `RNF-009` como `Could` ou elevar sua prioridade para `Should`
+- **Critérios e argumentos:** Um requisito de prioridade `Should` (`RF-011`) não pode depender de um requisito de prioridade menor (`Could`).
+- **Decisão e justificativa:** Elevar `RNF-009` de `Could` para `Should`, alinhando sua prioridade ao `RF-011`.
+- **Participantes e contribuições:** Hugo Ribeiro registrou a definição da equipe para resolver a inconsistência `INC-010`; a equipe revisa na aprovação do PR.
+- **Divergências / pendências:** O prazo de retenção segue dependente da instituição (D7).
+- **Impacto:** 03-requisitos.md, RNF-009, 08-rastreabilidade.md
+- **Issue / PR:** [PR #8](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/8)
+
+## DEC-013 — Delimitação de visitantes e terceirizados sem SIGAA fora desta versão
+- **Data:** 18/12/2026
+- **Problema / necessidade:** A `RN-005` prevê acesso de visitantes da Categoria III com autorização prévia da UFPB, mas não havia requisito nem fluxo de acesso para pessoas sem matrícula no SIGAA (`INC-007`, `D2`).
+- **Alternativas consideradas:** Criar um novo requisito e fluxo de cadastro/autorização de visitantes sem consulta à PRAPE/SRU e SIGAA/TI, ou delimitar explicitamente o escopo desta versão
+- **Critérios e argumentos:** Sem retorno prévio da PRAPE/SRU e da SIGAA/TI para definir o mecanismo de autenticação e autorização de visitantes, propor um fluxo não validado introduziria suposições sem respaldo. Docentes e servidores da Categoria III já possuem credencial institucional no SIGAA.
+- **Decisão e justificativa:** Docentes e servidores da Categoria III com login no SIGAA são atendidos normalmente pelo `RF-001`. Visitantes e terceirizados sem credencial no SIGAA ficam fora do escopo desta versão do RUMA, mantendo o fluxo presencial com autorização da PRAPE/SRU (`RN-005`); eventual inclusão futura segue registrada em `D2`.
+- **Participantes e contribuições:** Hugo Ribeiro registrou a delimitação de escopo para resolver a inconsistência `INC-007`; a equipe revisa na aprovação do PR.
+- **Divergências / pendências:** Eventual atendimento a visitantes/terceirizados sem SIGAA em versões futuras depende de definição institucional (`D2`).
+- **Impacto:** 01-visao.md, 02-elicitacao.md (D2), RN-005, RF-001, RF-003, 08-rastreabilidade.md
+- **Issue / PR:** [PR #8](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/8)
+
+## DEC-014 — Inclusão dos dados de suporte (RF-016) na política de privacidade (RNF-004)
+- **Data:** 18/12/2026
+- **Problema / necessidade:** O `RNF-004` listava os dados permitidos para armazenamento no RUMA, mas não mencionava os relatos de problema, protocolos e fotos opcionais enviados voluntariamente no suporte (`RF-016`, `UC-008`).
+- **Alternativas consideradas:** Remover o anexo opcional de fotos do `RF-016` ou incluir explicitamente os dados de suporte na lista de dados permitidos do `RNF-004` com limitação de retenção
+- **Critérios e argumentos:** O envio de descrição e foto opcional já faz parte do fluxo e do protótipo (`UI-013`) e auxilia a equipe do RU e a PRAPE/SRU na resolução de problemas, desde que não armazene dados bancários/de cartão e respeite prazo de retenção institucional (LGPD).
+- **Decisão e justificativa:** Reconciliar `RNF-004` e `RF-016`, incluindo relatos de problema, números de protocolo e anexos fotográficos enviados voluntariamente no suporte na lista de dados permitidos do `RNF-004`, mantidos apenas pelo prazo necessário ao atendimento e sem dados bancários ou de cartão.
+- **Participantes e contribuições:** Hugo Ribeiro registrou o ajuste de consistência; a equipe revisa na aprovação do PR.
+- **Divergências / pendências:** O prazo exato de retenção dos relatos e anexos depende de validação institucional (`VAL-004`).
+- **Impacto:** 03-requisitos.md, RNF-004, RF-016, UC-008, 08-rastreabilidade.md
+- **Issue / PR:** [PR #8](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/8)

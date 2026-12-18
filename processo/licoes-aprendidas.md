@@ -8,7 +8,7 @@
 - Inspecionar o próprio rascunho encontrou falhas que ninguém tinha visto (REV-001 a REV-005).
 - Os dados dos usuários mudaram prioridades e a nossa opinião (VAL-002, MUD-001).
 - Requisito vago não se testa; meta mensurável, sim (RNF-001, REV-002).
-- Quem decide fora do time precisa ser consultado cedo (dúvidas D1 a D8).
+- Quem decide fora do time precisa ser consultado cedo (dúvidas D1 a D9).
 - Restrições reais de uso geram requisitos: a falta de internet na entrada do RU levou ao RNF-010.
 - Artefatos escritos por pessoas diferentes precisam ser conferidos em conjunto, para que nomes, valores e formatos não divirjam.
 
