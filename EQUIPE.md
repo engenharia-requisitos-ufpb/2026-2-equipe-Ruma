@@ -11,7 +11,7 @@
 | João Bosco Duarte | @JoaoBoscoDuarte | [PENDENTE: artefato] | [PENDENTE: contribuições] |
 | Lara Gomes | @LaraGGomes | Requisitos não funcionais | Colaboração em todos os requisitos; revisão de RF-006 a RF-015; análise documental (ENT-002); brainstorming (ENT-003) |
 | Rebeca Belmont | [PENDENTE: usuário] | [PENDENTE: artefato] | [PENDENTE: contribuições] |
-| Ruan Campelo | [PENDENTE: usuário] | [PENDENTE: artefato] | [PENDENTE: contribuições] |
+| Ruan Campelo | @RuanCampello | Interfaces e protótipos, rastreabilidade e UC-009 | Prototipação (ENT-005) e revisão de UC-001 a UC-008 |
 
 ## Acordos (caso faça sentido para o time, preencher também essas informações)
 - Canal principal de comunicação: [PENDENTE: preencher]
