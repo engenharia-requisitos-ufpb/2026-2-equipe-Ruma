@@ -5,6 +5,7 @@
 |---|---|---|---|---|---|
 | VAL-001 | Inspecionar os requisitos (ambiguidade, completude, verificabilidade) | Equipe | Inspeção interna em duas rodadas | Não foi registrado critério de saída antes da inspeção | Toda a equipe |
 | VAL-002 | Confirmar o problema, a utilidade das funcionalidades e as restrições de uso | Usuários do RU (comunidade UFPB) | Questionário: uso do RU e tempo de fila; etapa em que mais se perde tempo; utilidade de cada funcionalidade (1 a 5) e função única; restrições de uso; pergunta aberta | Não foi registrado critério de sucesso antes da coleta | Ana Carolina Camilo |
+| VAL-003 | Verificar se os usuários concluem as tarefas principais no protótipo sem ajuda | 5 estudantes usuários do RU (ao menos 1 da Categoria I) e 1 fiscal ou funcionário do RU | Entrar com a matrícula (UI-001); agendar o pagamento do ticket (UI-004); abrir o ticket do dia sem internet (UI-005); validar uma entrada como fiscal (UI-009) | Cada tarefa concluída sem ajuda por pelo menos 4 de 5 participantes; agendamento em até 7 toques após o login (referência do RNF-006) | Ruan Campelo e Ana Carolina Camilo |
 
 ## Execução e resultados
 | ID | Data | Método executado | Evidência anonimizada | Resultado | Limitações | Decisão/issue |
@@ -43,6 +44,6 @@
 
 **Adiado:** fila em tempo real.
 
-**Ainda não validado:** protótipo com usuários, valores dos RNF com o RU e regras com a PRAPE/SRU. [PENDENTE: planejar VAL-003 (teste de tarefas no protótipo), se a equipe for executá-lo]
+**Ainda não validado:** protótipo com usuários, valores dos RNF com o RU e regras com a PRAPE/SRU. O teste de tarefas no protótipo (VAL-003) está planejado, mas ainda não foi executado.
 
 > Opiniões positivas não substituem testes de tarefas nem evidências de cobertura. Registrar consentimento e evitar dados sensíveis.

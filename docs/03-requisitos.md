@@ -46,7 +46,21 @@ Escala MoSCoW (Must, Should, Could, Won't). A prioridade foi definida pela equip
 
 Ajustes após a validação (VAL-002): a compra do ticket (RF-003) foi confirmada como principal e continua Must; RF-009 passou de Should para Could (menor média, 4,21; 1% o escolheria como função única); RF-011 passou de Won't para Should por decisão da equipe.
 
-[PENDENTE: justificativa individual dos demais requisitos Must (RF-001, 002, 004, 005, 006, 012, 013; RNF-001 a 005 e 010)]
+Justificativa dos demais requisitos Must:
+
+- **RF-001** (entrar com a matrícula): é pré-requisito de todos os fluxos. Sem identificar o usuário, não há como aplicar a categoria (RN-002) nem vincular o ticket a uma pessoa (RNF-002).
+- **RF-002** (categoria e valor): o valor cobrado depende da categoria definida pela Portaria UFPB nº 278/2025 (RN-002). Sem ele, a compra (RF-003) não pode ser feita.
+- **RF-004** (QR Code e código de validação): substitui a digitação da matrícula na catraca, etapa apontada como a mais demorada por 35% dos respondentes (VAL-002).
+- **RF-005** (validar o ticket na entrada): sem a validação, o ticket comprado no app não dá acesso ao RU. Atua sobre a catraca, a etapa mais citada (VAL-002).
+- **RF-006** (recusar código utilizado ou de outra data): garante o uso único do ticket (RN-001, RNF-002). Sem ele, um mesmo código poderia liberar várias entradas.
+- **RF-012** (ticket diário da Categoria I): esses usuários não pagam e não passam pelo caixa, então só entram pelo app se o ticket for disponibilizado. Entre os 28 respondentes com subsídio total, 18 apontaram a catraca como a etapa de maior perda de tempo (VAL-002).
+- **RF-013** (liberar por matrícula digitada): é a contingência quando o app ou a internet falham. Sem ela, a entrada pararia; 49% dos usuários nem sempre têm internet na entrada (VAL-002).
+- **RNF-001** (validação em até 4 s): a catraca é hoje a etapa mais lenta (35%, VAL-002). Se a validação for lenta, o app não reduz a fila.
+- **RNF-002** (uso único e expiração): aplica a RN-001 e impede o reuso ou o compartilhamento do código.
+- **RNF-003** (contingência em até 1 minuto): com 49% dos usuários sem internet garantida na entrada (VAL-002), uma falha no pico sem contingência rápida pararia a entrada.
+- **RNF-004** (privacidade): exigência da LGPD e da RN-003. O RUMA não pode reter dados de pagamento.
+- **RNF-005** (disponibilidade de 99%): a compra pelo app é a função principal (73% a escolheriam como função única, VAL-002). Com o app fora do ar no pico, a fila volta para o caixa.
+- **RNF-010** (ticket visível sem internet): 49% dos usuários nem sempre têm internet na entrada (VAL-002). Sem isso, o usuário não consegue apresentar o código.
 
 ## Checklist de qualidade
 - [x] Cada requisito possui ID único, origem, prioridade e status
@@ -54,4 +68,4 @@ Ajustes após a validação (VAL-002): a compra do ticket (RF-003) foi confirmad
 - [x] Cada RNF apresenta condição e medida de verificação
 - [x] Regras de negócio não estão confundidas com RF/RNF
 - [ ] Conflitos, dependências e exceções estão explícitos
-- [ ] Requisitos críticos possuem justificativa de prioridade
+- [x] Requisitos críticos possuem justificativa de prioridade

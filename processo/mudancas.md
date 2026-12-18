@@ -8,6 +8,7 @@
 | MUD-004 | VAL-002 | Compra antecipada, semanal ou mensal | Atendida em parte pelo agendamento (regra institucional); encaminhada à PRAPE/SRU | RF-015, UC-004 | Hugo Ribeiro | [PR #4](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/4) | Atendida em parte; aguarda PRAPE/SRU |
 | MUD-005 | VAL-002 | Ver a fila em tempo real | Adiada: o RUMA não mede a fila externa | RF-011 | Hugo Ribeiro | [PR #4](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/4) | Adiada |
 | MUD-006 | Professora | Gerar relatórios de uso | Aceita: RF-011 de Won't para Should | RF-011, UC-009 | Hugo Ribeiro | [PR #4](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/4) | Em revisão |
+| MUD-007 | Rastreabilidade (INC-002) | Cobrir no caso de uso todas as categorias do RF-016 | Aceita: UC-008 ampliado para "Reportar problema" (DEC-010) | UC-008, RF-016, 05-casos-de-uso.md | Ana Carolina Camilo | [PR #7](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/7) | Em revisão |
 
 ## Mudanças não realizadas
 - **Compra antecipada:** a regra do RU só permite compra no dia (RN-001). Efeito: parte dos pedidos fica sem atendimento completo.
