@@ -37,5 +37,6 @@ Os casos de uso ([05-casos-de-uso.md](05-casos-de-uso.md)) foram usados como esp
 | D6 | Como a confirmação do pagamento e a lista da Categoria I chegam ao RUMA? | SIGAA/TI e financeiro |
 | D7 | Quantos usuários simultâneos no pico e por quanto tempo guardar os registros? | RU e PRAPE/SRU |
 | D8 | Procedimento de confirmação de elegibilidade de dependentes. Sugestão: consulta à relação de dependentes homologados via SIGAA (modelo dos editais do Auxílio RU Parentalidade, crianças de até 12 anos) ou aprovação manual pela PRAPE/SRU em painel administrativo. | PRAPE/SRU |
+| D9 | Cada ticket vale para uma refeição específica (café da manhã, almoço ou jantar, DEC-011). Como ficam os horários de cada refeição, o limite de expiração (hoje 23h59, RNF-002) e o ticket automático da Categoria I (RF-012: um por refeição ou um por dia)? O questionário só perguntou sobre almoço e jantar. | RU e PRAPE/SRU |
 
 **Atenção:** diferenciar técnicas planejadas de técnicas efetivamente executadas. Não anexar entrevistas com dados pessoais sem consentimento e controle de acesso.

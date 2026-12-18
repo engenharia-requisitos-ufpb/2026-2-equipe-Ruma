@@ -119,7 +119,7 @@ Registrar decisões relevantes, inclusive as tomadas em reunião presencial. Rec
 - **Critérios e argumentos:** O consumo no RU ocorre por turno de refeição; cada ticket corresponde a uma refeição específica do dia, e quem desejar fazer outra refeição (no mesmo dia ou em outro) deve adquirir um novo ticket. Isso alinha o SRS ao protótipo (`UI-004`, `UI-005`, `UI-011`) e aos relatórios por refeição (`RF-011`).
 - **Decisão e justificativa:** Cada ticket vale para um dia e uma refeição específica (café da manhã, almoço ou jantar). Consumir outra refeição exige um novo ticket.
 - **Participantes e contribuições:** Hugo Ribeiro registrou a definição da equipe para resolver a inconsistência `INC-003`; a equipe revisa na aprovação do PR.
-- **Divergências / pendências:** Nenhuma divergência registrada até a revisão do PR.
+- **Divergências / pendências:** Horários por refeição, expiração e ticket da Categoria I seguem em aberto com o RU e a PRAPE/SRU (D9).
 - **Impacto:** 01-visao.md (glossário), RN-001, RF-003, RF-004, RF-006, RF-012, RF-015, RNF-002, UC-002, UC-003, UC-004, 08-rastreabilidade.md
 - **Issue / PR:** [PR #8](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/8)
 
