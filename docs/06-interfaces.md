@@ -4,19 +4,19 @@ Protótipo no Figma: [RUMA, protótipo](https://www.figma.com/design/L4sXsmXw0SI
 
 | Tela/fluxo | Objetivo | Requisitos atendidos | Link/arquivo | Estado da validação |
 |---|---|---|---|---|
-| UI-001 | Login: matrícula, senha e mensagens de erro (Usuário) | RF-001 | Figma 01 | Pendente |
-| UI-002 | Início: categoria, valor, ticket do dia e acesso às demais telas (Usuário) | RF-002, RF-012 | Figma 02 | Pendente |
-| UI-003 | Compra: valor, Pix ou cartão, situação do pagamento (Usuário) | RF-003 | Sem tela (INC-005) | Pendente |
-| UI-004 | Agendamento: dia do consumo, valor e encaminhamento ao banco (Usuário) | RF-015 | Figma 03–06 | Pendente |
-| UI-005 | Ticket do dia: QR Code e código de validação (Usuário) | RF-004, RNF-010 | Figma 07–08 | Pendente |
-| UI-006 | Cardápio do dia e aviso de alteração (Usuário) | RF-007, RF-008 | Sem tela (INC-005) | Pendente |
-| UI-007 | Dependentes: cadastro e consentimento (Usuário) | RF-014 | Sem tela (INC-005) | Pendente |
-| UI-008 | Reembolso: pedido (Usuário) | RF-016 | Sem tela (INC-005) | Pendente |
-| UI-009 | Validação: leitura do QR Code, código de validação, resultado e matrícula (Fiscal) | RF-005, RF-006, RF-013 | Figma 09 (parcial: sem digitação de código ou matrícula) | Pendente |
-| UI-010 | Edição do cardápio (Funcionário do RU) | RF-010 | Sem tela (INC-005) | Pendente |
-| UI-011 | Relatórios: períodos, filtros, indicadores e exportação (Funcionário do RU) | RF-011 | Figma 13–16 | Pendente |
-| UI-012 | Localização das unidades do RU e horários (Usuário) | RF-017 | Figma 10 | Pendente |
-| UI-013 | Relato de problema e protocolo (Usuário) | RF-016 | Figma 11–12 | Pendente |
+| UI-001 | Login: matrícula, senha e mensagens de erro (Usuário) | RF-001 | Figma 01 | Planejada (VAL-003) |
+| UI-002 | Início: categoria, valor, ticket do dia e acesso às demais telas (Usuário) | RF-002, RF-012 | Figma 02 | Pendente (incluir fluxo Categoria I para VAL-003) |
+| UI-003 | Compra: valor, Pix ou cartão, situação do pagamento (Usuário) | RF-003 | Sem tela (INC-005) | Pendente (sem tela — INC-005) |
+| UI-004 | Agendamento: dia do consumo, valor e encaminhamento ao banco (Usuário) | RF-015 | Figma 03–06 | Planejada (VAL-003) |
+| UI-005 | Ticket do dia: QR Code e código de validação (Usuário) | RF-004, RNF-010 | Figma 07–08 | Planejada (VAL-003) |
+| UI-006 | Cardápio do dia e aviso de alteração (Usuário) | RF-007, RF-008 | Sem tela (INC-005) | Pendente (sem tela — INC-005) |
+| UI-007 | Dependentes: cadastro e consentimento (Usuário) | RF-014 | Sem tela (INC-005) | Pendente (sem tela — INC-005) |
+| UI-008 | Reembolso: pedido (Usuário) | RF-016 | Sem tela (INC-005) | Pendente (sem tela — INC-005) |
+| UI-009 | Validação: leitura do QR Code, código de validação, resultado e matrícula (Fiscal) | RF-005, RF-006, RF-013 | Figma 09 (parcial: sem digitação de código ou matrícula) | Planejada (VAL-003, parcial) |
+| UI-010 | Edição do cardápio (Funcionário do RU) | RF-010 | Sem tela (INC-005) | Pendente (sem tela — INC-005) |
+| UI-011 | Relatórios: períodos, filtros, indicadores e exportação (Funcionário do RU) | RF-011 | Figma 13–16 | Planejada (VAL-003) |
+| UI-012 | Localização das unidades do RU e horários (Usuário) | RF-017 | Figma 10 | Planejada (VAL-003) |
+| UI-013 | Relato de problema e protocolo (Usuário) | RF-016 | Figma 11–12 | Planejada (VAL-003) |
 
 ## Fluxos do protótipo
 

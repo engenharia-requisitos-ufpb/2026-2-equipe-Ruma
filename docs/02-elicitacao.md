@@ -30,7 +30,7 @@ Os casos de uso ([05-casos-de-uso.md](05-casos-de-uso.md)) foram usados como esp
 | # | Dúvida ou conflito | Quem decide |
 |---|---|---|
 | D1 | Estudantes pedem compra antecipada; a regra permite só no dia. A equipe propõe agendar o pagamento (RF-015). | PRAPE/SRU |
-| D2 | Como entram Categoria III e crianças sem matrícula? Proposta para dependentes: RF-014. Categoria III segue em aberto. | PRAPE/SRU e SIGAA/TI |
+| D2 | Como entram visitantes/terceirizados sem matrícula no SIGAA e crianças sem matrícula? Proposta para dependentes: RF-014. Para esta versão, visitantes e terceirizados sem SIGAA ficam fora do escopo (DEC-013); eventual inclusão futura depende da PRAPE/SRU e SIGAA/TI. | PRAPE/SRU e SIGAA/TI |
 | D3 | Categoria I tem compra de valor zero? Proposta: ticket diário automático (RF-012). | PRAPE/SRU |
 | D4 | O pagamento pode ser iniciado pelo app no canal da conta única? | Setor financeiro e PRAPE |
 | D5 | O fiscal valida no celular ou em leitor de catraca? O código de validação é digitado em teclado da catraca ou no dispositivo do fiscal? Há internet estável? | RU e SIGAA/TI |

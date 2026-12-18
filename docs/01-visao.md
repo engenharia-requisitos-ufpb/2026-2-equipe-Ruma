@@ -39,7 +39,7 @@ Evidências (questionário com 145 respostas, das quais 141 de usuários do RU; 
 
 - Retenção ou armazenamento de dados de pagamento e decisão sobre valores.
 - Compra antecipada de ticket (há apenas agendamento da autorização do pagamento).
-- Fluxo para o público em geral.
+- Fluxo para o público em geral e para visitantes ou terceirizados da Categoria III sem credencial no SIGAA (atendidos pelo fluxo presencial com autorização da PRAPE/SRU, conforme RN-005 e DEC-013).
 - Fila em tempo real (avaliar em versão futura, com base nos dados de RF-011).
 - Ampliação física do RU, número de caixas e catracas e organização da fila da comida.
 
@@ -48,7 +48,7 @@ O RUMA atende a três grandes grupos da rede acadêmica da UFPB.
 
 - **Estudantes:** usuários principais, que compram o ticket e entram no RU.
 - **Funcionários do RU:** fiscais de entrada e equipe administrativa que atualiza o cardápio.
-- **Rede acadêmica (servidores, docentes, terceirizados e visitantes):** usuários da Categoria III, sem subsídio; o acesso segue em aberto (D2).
+- **Rede acadêmica (servidores, docentes, terceirizados e visitantes):** usuários da Categoria III, sem subsídio. Docentes e servidores com credencial institucional no SIGAA utilizam o login institucional (RF-001); visitantes e terceirizados sem vínculo no SIGAA ficam fora do escopo desta versão (RN-005, DEC-013, D2).
 
 ### Ana, a estudante (usuária principal)
 Ana tem 22 anos, estuda Engenharia na UFPB e almoça no RU quase todos os dias. Quer ganhar tempo, organizar a rotina e concluir o curso com saúde. Hoje perde boa parte do intervalo entre aulas nas filas e muitas vezes só descobre na hora que o cardápio mudou. Com o RUMA, compra o ticket da refeição pelo celular, entra com o código e consulta o cardápio antes de sair da aula.
@@ -70,7 +70,7 @@ Perfil administrativo que atualiza o cardápio, acompanha as vendas e o moviment
 | Termo | Definição |
 |---|---|
 | RU | Restaurante Universitário da UFPB |
-| Ticket | Autorização de uso único para uma entrada no RU, válida na data de emissão |
+| Ticket | Autorização de uso único para uma entrada em uma refeição específica (café da manhã, almoço ou jantar) no RU, válida na data de emissão (DEC-011) |
 | Código | Identificador de uso único do ticket, apresentado como QR Code ou como código de validação |
 | Código de validação | Código de 4 caracteres alfanuméricos digitado pelo usuário na entrada |
 | Identificador da cobrança | Identificador da transação de pagamento, no formato RU-0000-0000; não é usado na entrada (DEC-008) |

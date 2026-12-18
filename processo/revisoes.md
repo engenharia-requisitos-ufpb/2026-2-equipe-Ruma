@@ -8,12 +8,15 @@
 | REV-004 | 30/11/2026 | RNF-003, RF-013 | Equipe (texto do Marco I) | Equipe (inspeção interna, 1ª rodada, VAL-001) | Matrícula digitada como alternativa — incompletude: não diz quando vale (média) | Corrigido em RNF-003 | [PR #5](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/5) |
 | REV-005 | 11/12/2026 | RF-011 | Equipe (texto do Marco I) | Equipe (inspeção interna, 2ª rodada, VAL-001) | "Gerar relatórios de uso" — não verificável: não diz quais dados nem período (média) | Corrigido: indicadores, período e formato definidos | [PR #4](https://github.com/engenharia-requisitos-ufpb/2026-2-equipe-Ruma/pull/4) |
 
-## Checklist do revisor
-- [ ] Clareza e ausência de ambiguidades
-- [ ] Completude e tratamento de exceções
-- [ ] Verificabilidade e critérios de aceitação
-- [ ] Consistência com artefatos relacionados
-- [ ] Rastreabilidade e impacto atualizados
-- [ ] Feedback específico, respeitoso e acionável
+## Nota sobre revisões de PRs
+Os registros `REV-001` a `REV-005` documentam os defeitos encontrados nas duas rodadas de inspeção interna (`VAL-001`). As revisões cruzadas individuais dos PRs #1 a #7 (atribuídas em [responsabilidades.md](responsabilidades.md)) foram conduzidas diretamente nos Pull Requests do GitHub e não tiveram verificações individuais transcritas nesta tabela.
+
+## Checklist do revisor (aplicado na inspeção VAL-001)
+- [x] Clareza e ausência de ambiguidades (REV-001)
+- [x] Completude e tratamento de exceções (REV-003, REV-004)
+- [x] Verificabilidade e critérios de aceitação (REV-002, REV-005)
+- [ ] Consistência com artefatos relacionados (inconsistências abertas registradas em [08-rastreabilidade.md](../docs/08-rastreabilidade.md): INC-005 e INC-006, além do ajuste pendente no Figma de INC-004)
+- [x] Rastreabilidade e impacto atualizados
+- [x] Feedback específico, respeitoso e acionável
 
 > Revisão não é apenas aprovação: registrar ao menos uma verificação concreta, inclusive quando não houver defeitos.
