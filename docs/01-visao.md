@@ -16,8 +16,7 @@ Evidências (questionário com 145 respostas, das quais 141 de usuários do RU; 
 - Reduzir a fila do RU na compra do ticket e na validação da entrada.
 - Permitir compra pelo celular e entrada por QR Code ou código de validação.
 - Metas verificáveis do produto: validação em até 4 s em 90% das tentativas (RNF-001) e compra em até 7 toques após o login (RNF-006).
-
-[PENDENTE: meta mensurável de redução do tempo de fila (valor atual, valor alvo e como medir)]
+- Meta de redução da fila: reduzir de 41% (VAL-002) para no máximo 20% a parcela de usuários que esperam mais de 30 minutos no horário de pico, medida pela mesma pergunta do questionário aplicada 3 meses após a implantação.
 
 ## 1.3 Interessados e perfis de usuário
 | Interessado | Necessidade | Participação na elicitação/validação |
@@ -74,6 +73,7 @@ Perfil administrativo que atualiza o cardápio, acompanha as vendas e o moviment
 | Ticket | Autorização de uso único para uma entrada no RU, válida na data de emissão |
 | Código | Identificador de uso único do ticket, apresentado como QR Code ou como código de validação |
 | Código de validação | Código de 4 caracteres alfanuméricos digitado pelo usuário na entrada |
+| Identificador da cobrança | Identificador da transação de pagamento, no formato RU-0000-0000; não é usado na entrada (DEC-008) |
 | Categoria de acesso | Classificação I, II ou III que define o subsídio |
 | PRAPE | Pró-Reitoria de Assistência e Promoção ao Estudante; órgão responsável pelas regras de acesso e pelo canal de pagamento, junto com a SRU |
 | SRU | Superintendência dos Restaurantes Universitários |
